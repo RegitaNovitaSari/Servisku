@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="hijau_tua">#183036</color>
+    <color name="teal">#087F6F</color>
+    <color name="teal_muda">#E3F2EC</color>
+    <color name="latar">#F3F7F7</color>
+    <color name="putih">#FFFFFF</color>
+    <color name="teks_utama">#1A2E35</color>
+    <color name="teks_abu">#6B7C80</color>
+    <color name="garis">#E3EAEA</color>
+    <color name="kuning_muda">#FFEFCF</color>
+    <color name="kuning_teks">#9A5B00</color>
+    <color name="lime">#CFF29A</color>
+</resources>
